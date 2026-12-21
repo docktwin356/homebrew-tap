@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://docktwin356.github.io/DockTwin/"><img src="https://raw.githubusercontent.com/docktwin356/DockTwin/main/docs/img/social-preview.png" width="100%" alt="DockTwin · Your Mac’s Dock on both screens."></a>
+</p>
+
 # DockTwin Homebrew tap
 
 ```bash
