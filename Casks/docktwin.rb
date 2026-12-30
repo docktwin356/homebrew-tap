@@ -1,6 +1,6 @@
 cask "docktwin" do
-  version "1.4.1"
-  sha256 "b5863c1bb6e3d0633daad42f55d3c5f2e2a9b74b5731eabe10ad4d4785a4f530"
+  version "3.2.0"
+  sha256 "2896ac915a0aad2d5092c32955609083d25e10bee394c181ee7880dd708843e3"
 
   url "https://github.com/docktwin356/DockTwin/releases/download/v#{version}/DockTwin.zip"
   name "DockTwin"
